@@ -16,5 +16,13 @@ A sleek, dark-mode mobile application UI concept for cinema ticket booking. Desi
 * **Target Framework:** React Native / Flutter
 * **Icons & Assets:** Vector iconography, custom curved UI elements
 
+## 🎨 Figma Design
+
+A modern **movie ticket booking app UI** designed in Figma, focusing on intuitive navigation, clean visual hierarchy, and a smooth movie discovery and booking experience.
+
+🔗 **[View Figma Design](https://www.figma.com/design/84Vw94eYC6oNMSgLuFc2K2/Untitled?t=pjWa7VuonPFMDSVP-1)**
+
+> Explore the complete MoviePass app interface and UI components in Figma.
+
 ## 👤 Author
 **Sumaiya Salekin Saba**
